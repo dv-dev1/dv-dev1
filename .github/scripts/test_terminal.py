@@ -76,6 +76,19 @@ class TerminalSvgTest(unittest.TestCase):
                 self.assertIn(row_y, appear, row_y)
                 self.assertLessEqual(appear[row_y], float(k), f"cursor na linha {row_y} antes do $")
 
+    def test_final_clip_reaches_right_edge(self):
+        for clip in self.root.findall(f".//{NS}clipPath"):
+            rect = clip.find(f"{NS}rect")
+            last = float(rect.find(f"{NS}animate").get("values").split(";")[-1])
+            self.assertGreaterEqual(last, 880 - float(rect.get("x")))
+
+    def test_text_width_pinned_across_fonts(self):
+        for t in self.root.iter(f"{NS}text"):
+            if t.get("clip-path"):
+                text = "".join(t.itertext())
+                self.assertEqual(t.get("textLength"), f"{len(text) * FONT_SIZE * CHAR_W:.2f}", text)
+                self.assertEqual(t.get("lengthAdjust"), "spacing")
+
     def test_spinner_has_label(self):
         frames = [t for t in self.root.iter(f"{NS}text") if "deploying" in "".join(t.itertext())]
         self.assertEqual(len(frames), 15)

@@ -44,14 +44,14 @@ def build_svg(lines, seed=7):
             t += rnd.uniform(0.035, 0.09) + (0.15 if cmd[k - 1] == " " else 0)
             steps.append((t, _w(k)))
             cursor.append((t, X0 + _w(2 + k), y_of(row)))
-        steps[-1] = (steps[-1][0], _w(len(cmd)) + 10)
+        steps[-1] = (steps[-1][0], WIDTH)  # nada a direita: clip passa da borda
         clips.append((cmd, X0 + _w(2), y_of(row), steps, BRIGHT))
         t += 0.35
         if i == len(lines) - 1:  # spinner antes do output do ultimo comando
             cursor.append((t, -20, y_of(row + 1)))
             spin = [(t + f * 0.08, SPINNER[f % len(SPINNER)]) for f in range(15)]
             t += 15 * 0.08
-        clips.append((out, X0, y_of(row + 1), [(t, _w(len(out)) + 10)], ACC if i == len(lines) - 1 else TEXT))
+        clips.append((out, X0, y_of(row + 1), [(t, WIDTH)], ACC if i == len(lines) - 1 else TEXT))
         cursor.append((t, X0 + _w(2), y_of(row + 2)))
         prompts.append((row + 2, t))  # proximo $ junto com o cursor
         t += 0.45
@@ -72,7 +72,7 @@ def build_svg(lines, seed=7):
     for n, (text, x, y, steps, color) in enumerate(clips):
         anim = discrete("width", [(s, f"{w:.1f}") for s, w in steps], 0)
         defs.append(f'<clipPath id="c{n}"><rect x="{x:.2f}" y="{y - FONT_SIZE}" width="0" height="{FONT_SIZE + 8}">{anim}</rect></clipPath>')
-        body.append(f'<text x="{x:.2f}" y="{y}" fill="{color}" clip-path="url(#c{n})" xml:space="preserve">{escape(text)}</text>')
+        body.append(f'<text x="{x:.2f}" y="{y}" fill="{color}" clip-path="url(#c{n})" xml:space="preserve" textLength="{_w(len(text)):.2f}" lengthAdjust="spacing">{escape(text)}</text>')
     for row, at in prompts:
         body.append(f'<text x="{X0}" y="{y_of(row)}" fill="{ACC}" opacity="0">{discrete("opacity", [(at, 1)], 0)}$</text>')
     for f, (at, ch) in enumerate(spin):
