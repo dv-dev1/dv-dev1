@@ -3,6 +3,8 @@
   <img src=".github/assets/header-light.svg" alt="Daniel Vieira — AI Full Stack Engineer" width="880" />
 </picture>
 
+<img src=".github/assets/terminal.svg" alt="Terminal: cost per query cut 99.3%, focus on agent harnesses and MCP, stack Python, FastAPI, LangGraph, Pinecone, Next.js, AWS" width="880" />
+
 Building LLM agents that survive production, and the full stack around them.
 
 ---
