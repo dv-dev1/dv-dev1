@@ -30,6 +30,16 @@ My work sits where **agents, product and production reliability** meet.
 
 ---
 
+## Projects
+
+- [three-way-match](https://github.com/dv-dev1/three-way-match) — agent that checks an invoice against the purchase order and the goods receipt. The model reads, rules in code decide, a person settles the mismatch. LangGraph, FastAPI, Postgres, Next.js · [demo](https://three-way-match-three.vercel.app)
+- [norma-rag](https://github.com/dv-dev1/norma-rag) — RAG over Brazilian data protection rules that cites the exact passage, with four versions of the search compared on quality, cost and latency. pgvector, FastAPI, Next.js · [demo](https://norma-rag.vercel.app)
+- [mcp-guard](https://github.com/dv-dev1/mcp-guard) — proxy for MCP servers against prompt injection: after the agent reads text from a stranger, an action with a side effect needs a person's approval. Python, MCP
+
+The demos use fictional documents and public laws.
+
+---
+
 ## Background
 
 - Conversational AI Engineer and Full Stack Developer at Smartspace

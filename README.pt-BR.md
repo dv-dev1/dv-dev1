@@ -30,6 +30,16 @@ Meu trabalho fica onde **agentes, produto e confiabilidade em produção** se en
 
 ---
 
+## Projetos
+
+- [three-way-match](https://github.com/dv-dev1/three-way-match) — agente que confere nota fiscal, pedido de compra e recebimento. O modelo lê, regras em código decidem, uma pessoa resolve a divergência. LangGraph, FastAPI, Postgres, Next.js · [demo](https://three-way-match-three.vercel.app)
+- [norma-rag](https://github.com/dv-dev1/norma-rag) — RAG sobre normas brasileiras de proteção de dados que cita o trecho exato, com quatro versões da busca comparadas em qualidade, custo e latência. pgvector, FastAPI, Next.js · [demo](https://norma-rag.vercel.app)
+- [mcp-guard](https://github.com/dv-dev1/mcp-guard) — proxy para servidores MCP contra prompt injection: depois que o agente lê texto de terceiros, ação com efeito colateral precisa da aprovação de uma pessoa. Python, MCP
+
+As demos usam documentos fictícios e leis públicas.
+
+---
+
 ## Trajetória
 
 - Engenheiro de IA Conversacional e Desenvolvedor Full Stack na Smartspace
