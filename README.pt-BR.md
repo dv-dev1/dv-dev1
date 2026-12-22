@@ -33,7 +33,7 @@ Meu trabalho fica onde **agentes, produto e confiabilidade em produção** se en
 ## Trajetória
 
 - Engenheiro de IA Conversacional e Desenvolvedor Full Stack na Smartspace
-- Migrei o agendamento de exames de um hospital de grande porte de n8n para agente em código — as marcações concluídas passaram de ~120 para ~230 por mês
+- Atuei no time que levou o agendamento de exames de um hospital de grande porte de n8n para agente em código — as marcações concluídas passaram de ~120 para ~230 nos primeiros meses após a migração
 - Reduzi em 99,3% o custo por consulta de um agente, de US$ 6,00 para US$ 0,04, com recuperação vetorial no lugar de um prompt de 600 mil tokens — [n8n-rag-catalog-optimizer](https://github.com/dv-dev1/n8n-rag-catalog-optimizer)
 - Construí um pipeline design-to-bot que reduziu em 80% o ciclo de engenharia de um bot, do protótipo em Figma ao bot em produção
 - Análise e Desenvolvimento de Sistemas (CST) no Unipê - Centro Universitário de João Pessoa
@@ -44,7 +44,7 @@ Meu trabalho fica onde **agentes, produto e confiabilidade em produção** se en
 
 Python · FastAPI · TypeScript · Node.js · React · Next.js  
 LangChain · LangGraph · RAG · Pinecone · MCP · evals · Botpress · n8n  
-PostgreSQL · MongoDB · Supabase · AWS · Docker · Terraform  
+PostgreSQL · MongoDB · Supabase · AWS · Docker  
 
 ---
 

@@ -33,7 +33,7 @@ My work sits where **agents, product and production reliability** meet.
 ## Background
 
 - Conversational AI Engineer and Full Stack Developer at Smartspace
-- Moved a large hospital's exam scheduling from n8n to an agent in code — completed bookings went from ~120 to ~230 a month
+- Worked on the team that moved a large hospital's exam scheduling from n8n to an agent in code — completed bookings went from ~120 to ~230 in the first months after the migration
 - Cut an agent's cost per query by 99.3%, from US$ 6.00 to US$ 0.04, with retrieval over Pinecone in place of a 600k-token prompt — [n8n-rag-catalog-optimizer](https://github.com/dv-dev1/n8n-rag-catalog-optimizer)
 - Built a design-to-bot pipeline that cut a bot's engineering cycle by 80%, from Figma prototype to production bot
 - Systems Analysis and Development (CST) at Unipê - Centro Universitário de João Pessoa
@@ -44,7 +44,7 @@ My work sits where **agents, product and production reliability** meet.
 
 Python · FastAPI · TypeScript · Node.js · React · Next.js  
 LangChain · LangGraph · RAG · Pinecone · MCP · evals · Botpress · n8n  
-PostgreSQL · MongoDB · Supabase · AWS · Docker · Terraform  
+PostgreSQL · MongoDB · Supabase · AWS · Docker  
 
 ---
 
